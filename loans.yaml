@@ -4,7 +4,7 @@ build:
 loans:
   message: "Hello! Welcome to Eazy Bank Loans Development API"
   contactDetails:
-    name: "Rajesh Reddy, Tech Lead"
+    name: "Rajesh Reddy, Staff Software Engineer"
     email: "rajesh.reddy@eazybank.com"
   onCallSupport:
     - "(+1) 800 123 1211"
