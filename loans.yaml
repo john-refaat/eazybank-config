@@ -2,10 +2,11 @@ build:
   version: 3.0.1
 
 loans:
-  message: "Hello! Welcome to Eazy Bank Loans Dev API"
+  message: "Hello! Welcome to Eazy Bank Loans Development API"
   contactDetails:
     name: "Rajesh Reddy, Tech Lead"
     email: "rajesh.reddy@eazybank.com"
   onCallSupport:
     - "(+1) 800 123 1211"
     - "(+1) 800 123 1212"
+    - "(+1) 800 123 1213"
